@@ -1,0 +1,11 @@
+# 构建产物
+build/
+app/build/
+*.apk
+*.aab
+.gradle/
+local.properties
+*.iml
+.idea/
+# Arduino
+*.zip
