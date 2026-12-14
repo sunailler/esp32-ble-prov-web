@@ -14,13 +14,6 @@
 #include <WiFiProv.h>
 #include <WebServer.h>
 
-// 兼容新旧 ESP32 核心：新版核心常量前缀为 NETWORK_PROV_*，旧版为 WIFI_PROV_*
-#ifndef NETWORK_PROV_SCHEME_BLE
-#define NETWORK_PROV_SCHEME_BLE            WIFI_PROV_SCHEME_BLE
-#define NETWORK_PROV_SCHEME_HANDLER_FREE_BTDM WIFI_PROV_SCHEME_HANDLER_FREE_BTDM
-#define NETWORK_PROV_SECURITY_1             WIFI_PROV_SECURITY_1
-#endif
-
 // ==================== 配网设备标识 ====================
 const char* PROV_SERVICE_NAME = "PROV_ESP32";  // BLE 设备名（App 里按这个搜）
 const char* PROV_POP          = "12345678";    // 配网密码（Proof of Possession），App 里要填一致
