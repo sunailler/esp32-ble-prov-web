@@ -4,11 +4,11 @@ plugins {
 
 android {
     namespace "com.esp32.provapp"
-    compileSdk 34
+    compileSdk 35
 
     defaultConfig {
         applicationId "com.esp32.provapp"
-        minSdk 21
+        minSdk 23
         targetSdk 34
         versionCode 1
         versionName "1.0"
@@ -31,4 +31,6 @@ dependencies {
     implementation 'androidx.webkit:webkit:1.12.1'
     // 乐鑫官方 BLE/SoftAP 配网库（JitPack）
     implementation 'com.github.espressif:esp-idf-provisioning-android:lib-2.4.4'
+    // 配网库内部事件总线（显式声明，避免传递依赖未带上）
+    implementation 'org.greenrobot:eventbus:3.3.1'
 }

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="Theme.ProvApp" parent="Theme.MaterialComponents.Light.NoActionBar">
+    <style name="Theme.ProvApp" parent="Theme.AppCompat.Light.NoActionBar">
         <item name="colorPrimary">#1e3c72</item>
         <item name="colorPrimaryDark">#2a5298</item>
         <item name="colorAccent">#ffd966</item>

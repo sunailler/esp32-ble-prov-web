@@ -3,7 +3,7 @@ pluginManagement {
         google()
         mavenCentral()
         gradlePluginPortal()
-        jitpack()
+        maven { url 'https://jitpack.io' }
     }
 }
 dependencyResolutionManagement {
